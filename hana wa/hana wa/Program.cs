@@ -10,7 +10,7 @@ namespace hana_wa
     {
         static void Main(string[] args)
         {
-            string uwu;
+            string uwuuwuwuwuwuwuwuwuwuwuwuwu;
         }
     }
 }
